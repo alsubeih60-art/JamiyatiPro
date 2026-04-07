@@ -1,0 +1,4 @@
+id,name,email,group_id,group_name,cycle_id,cycle_name,role
+1,Admin,admin@example.com,1,Admins,101,Cycle A,admin
+2,User New,newuser@example.com,1,Admins,101,Cycle A,user
+3,Test User,test@example.com,1,Admins,102,Cycle B,user
